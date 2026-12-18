@@ -25,12 +25,11 @@ class Solution:
             if second.next:
                 first.next = second.next
                 second.next = first
-                if prev_head:
-                    prev_head.next = second
             else:
                 first.next = None
                 second.next = first
-                if prev_head:
+
+            if prev_head:
                     prev_head.next = second
             curr = curr.next
         
